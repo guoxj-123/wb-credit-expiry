@@ -1,0 +1,10 @@
+# 运行时与构建残留
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+
+# 本地生成的看板产物（源码仓库不收录）
+*.html
+/dist/
